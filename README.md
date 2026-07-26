@@ -1,5 +1,6 @@
 # Authentication-Authorization-Service
 2/7 Projects to master  backend
+Before coding, try to understand what you are building. 
 
                     USER
                       │
